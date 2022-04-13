@@ -60,7 +60,7 @@ It's the job to the _**function**_ `TForm1.FindText` (under)
 
 First, we select the **flag option** to know if we search The **whole word** (_**FT_WHOLEWORD**_)  or not. 
 
-After that, we want to know if we search the text **case sensitive** (**FT_MATCHCASE**) or not.
+After that, we want to know if we search the text **case sensitive** (**_FT_MATCHCASE_**) or not.
 
 Finally we want to know if we search from _**top to bottom**_ or the inverse.
 
